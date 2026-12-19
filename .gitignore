@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+tunnel_results/
+my_tunnel_results/
+.DS_Store
+Thumbs.db

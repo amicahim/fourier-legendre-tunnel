@@ -94,3 +94,7 @@ The supplied numerical settings are 18 radial terms, angular harmonics 0, 2, ...
 **Semi-Analytical Fourier–Legendre Model for Elastoplastic Tunnel–Support Interaction Under Biaxial Loading**.
 
 Publication and citation details can be added when available.
+
+## Licence
+
+This code is distributed under the [MIT License](LICENSE).

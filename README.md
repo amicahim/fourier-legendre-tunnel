@@ -89,6 +89,12 @@ Stage 1 establishes the initial stresses. Stage 2 releases the original core pre
 
 The supplied numerical settings are 18 radial terms, angular harmonics 0, 2, ..., 16, 72 × 64 integration points per quarter, and 96 liner segments per quarter. The maximum increment is 0.025 within each unloading stage, the equilibrium tolerance is 1e-7, and the iteration limit is 40 before step reduction. These controls are separate from the eleven physical inputs. Failed equilibrium or constitutive updates raise an exception instead of returning a final prediction.
 
+## Verification dataset
+
+[Download the 1,000-case verification workbook](data/Tunnel_Support_Verification_1000.xlsx?raw=true).
+
+The Excel workbook contains all 1,000 paired supported-tunnel cases: physical inputs, RS2 results, proposed-method predictions, case errors, overall and grouped accuracy metrics, numerical settings, and a data dictionary. Both per-model and equal-ground summaries are provided. See [the dataset documentation](data/README.md) for units, weighting, response definitions, and provenance.
+
 ## Manuscript
 
 **Semi-Analytical Fourier–Legendre Model for Elastoplastic Tunnel–Support Interaction Under Biaxial Loading**.
